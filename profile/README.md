@@ -1,6 +1,6 @@
 # 📊 MetricsHour
 
-Global markets, trade & macro intelligence — [metricshour.com](https://metricshour.com)
+Global markets, trade & macro intelligence — [metricshour.com](https://metricshour.com/)
 
 Daily briefs, geographic revenue from SEC EDGAR, bilateral trade, macro calendars, and country indicators.
 
@@ -14,7 +14,7 @@ Daily briefs, geographic revenue from SEC EDGAR, bilateral trade, macro calendar
 
 ## 🔗 Elsewhere
 
-* 🌐 **Site:** [metricshour.com](https://metricshour.com)
+* 📊 **Datasets:** [MetricsHour geographic revenue datasets](https://metricshour.com/research/datasets/geo-revenue/)
 * 🐦 **X (Twitter):** [@metricshourcom](https://x.com/metricshourcom)
 * 💼 **LinkedIn:** [company/metricshour](https://www.linkedin.com/company/metricshour)
 * 🏆 **Kaggle:** [metricshour](https://www.kaggle.com/metricshour)
